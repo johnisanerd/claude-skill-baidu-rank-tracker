@@ -1,0 +1,22 @@
+{
+  "name": "claude-skill-baidu-rank-tracker",
+  "owner": {
+    "name": "John Cole",
+    "email": "29712567+johnisanerd@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Track keyword and domain rankings on Baidu for China SEO with the Apify Baidu Search Scraper.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apify-baidu-rank-tracker",
+      "source": "./apify-baidu-rank-tracker",
+      "skills": "./",
+      "description": "Track where a brand, domain, or competitor ranks on Baidu. Scheduled keyword checks read organic positions per SERP page and build a rank history for China SEO reporting, brand monitoring, and competitor watch.",
+      "keywords": ["apify", "baidu", "rank-tracker", "baidu-tracking", "china-seo", "serp", "monitoring", "mcp", "claude"],
+      "category": "data-extraction",
+      "version": "1.0.0"
+    }
+  ]
+}
